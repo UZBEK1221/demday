@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>TOGOTOP-Vohidjon</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0b0b;
+            color: white;
+            overflow-x: hidden;
+        }
+
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+
+        .stat-box {
+            background: linear-gradient(180deg, #222 0%, #111 100%);
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .float-animation {
+            animation: float 5s ease-in-out infinite;
+        }
+
+
+        .btn-gradient {
+            background: linear-gradient(90deg, #6366f1, #4f46e5);
+            transition: all 0.3s ease;
+        }
+
+        .btn-gradient:hover {
+            box-shadow: 0 0 25px rgba(79, 70, 229, 0.4);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center relative z-50">
+        <div class="flex items-center gap-10">
+            <div class="flex items-center gap-2 font-extrabold text-2xl tracking-tighter">
+                <span class="text-indigo-500">///</span> TOGOTOP
+            </div>
+            <p class="hidden lg:block text-[10px] text-gray-500 uppercase tracking-widest leading-tight">
+                Продвижение товаров<br>на Wildberries
+            </p>
+        </div>
+
+        <nav class="hidden lg:flex items-center space-x-6 glass-nav px-8 py-3 rounded-full text-[13px]">
+            <a href="#" class="hover:text-indigo-400 transition">Как это работает</a>
+            <a href="#" class="hover:text-indigo-400 transition">Сервисы <i
+                    class="fa-solid fa-chevron-down text-[10px]"></i></a>
+            <a href="#" class="hover:text-indigo-400 transition">Тарифы</a>
+            <a href="#"
+                class="text-emerald-400 bg-emerald-500/10 px-4 py-1.5 rounded-full border border-emerald-500/20">Переезд
+                на TOGOTOP</a>
+            <a href="#" class="hover:text-indigo-400 transition">Партнерам</a>
+            <a href="#" class="hover:text-indigo-400 transition">Помощь</a>
+        </nav>
+
+        <div class="flex items-center gap-4">
+            <button class="hidden sm:block text-sm font-semibold hover:text-indigo-400">Войти</button>
+            <button
+                class="bg-emerald-500 hover:bg-emerald-600 px-6 py-2.5 rounded-full text-sm font-bold transition">Регистрация</button>
+        </div>
+    </header>
+
+    <section class="max-w-7xl mx-auto px-6 pt-12 md:pt-24 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="text-center lg:text-left space-y-8">
+            <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">
+                С TOGOTOP <span class="text-indigo-500">ваши товары</span> <br>
+                всегда будут <span class="text-emerald-400 italic">в ТОПе</span>
+            </h1>
+            <p class="text-gray-400 text-lg max-w-lg mx-auto lg:mx-0 leading-relaxed">
+                Полный набор инструментов для продвижения на Wildberries, которые выведут ваш бизнес на новый уровень.
+            </p>
+            <button class="w-full sm:w-auto btn-gradient px-12 py-5 rounded-2xl text-xl font-bold shadow-2xl">
+                Попробовать бесплатно
+            </button>
+        </div>
+
+        <div class="relative flex justify-center lg:justify-end">
+            <div class="relative bg-[#111] border border-white/5 rounded-[45px] p-8 w-full max-w-[420px] shadow-2xl">
+                <div class="relative bg-gradient-to-br from-indigo-500/20 to-transparent rounded-[32px] p-6 mb-8">
+                    <img src="./img/Img1.png" alt="Sneaker"
+                        class="w-full transform -rotate-12 scale-110 drop-shadow-2xl">
+
+                    <div
+                        class="absolute -top-8 -right-8 bg-red-500 w-16 h-16 flex items-center justify-center rounded-2xl shadow-xl float-animation text-2xl">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="absolute top-1/4 -left-10 bg-emerald-500 w-12 h-12 flex items-center justify-center rounded-xl shadow-xl float-animation text-xl"
+                        style="animation-delay: 1s;">
+                        <i class="fa-solid fa-comment-dots"></i>
+                    </div>
+                    <div class="absolute -bottom-6 left-12 bg-purple-600 w-14 h-14 flex items-center justify-center rounded-xl shadow-xl float-animation text-2xl"
+                        style="animation-delay: 2s;">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                    </div>
+                </div>
+                <div class="flex justify-between items-center px-2">
+                    <div>
+                        <h3 class="font-bold text-xl uppercase tracking-tight italic">Спортивные кроссовки</h3>
+                        <p class="text-yellow-500 text-sm mt-1"><i class="fa-solid fa-star"></i> 4.9 <span
+                                class="text-gray-500 ml-1">1756 отзывов</span></p>
+                    </div>
+                    <div
+                        class="bg-yellow-500 w-12 h-12 flex items-center justify-center rounded-2xl text-black text-2xl shadow-lg">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 py-20">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 glass-nav p-10 md:p-14 rounded-[3.5rem] border-white/5">
+            <div class="flex items-center gap-5 border-b md:border-b-0 md:border-r border-white/10 pb-8 md:pb-0">
+                <div class="flex gap-1.5">
+                    <div
+                        class="stat-box w-11 h-14 flex items-center justify-center rounded-xl text-3xl font-black italic">
+                        3</div>
+                    <div
+                        class="stat-box w-11 h-14 flex items-center justify-center rounded-xl text-3xl font-black italic">
+                        1</div>
+                    <div
+                        class="stat-box w-11 h-14 flex items-center justify-center rounded-xl text-3xl font-black italic text-emerald-400">
+                        9</div>
+                </div>
+                <p class="text-[11px] text-gray-500 uppercase font-black tracking-widest leading-tight">
+                    Зарегистрировались<br>на сервисе</p>
+            </div>
+            <div class="flex items-center gap-5 border-b md:border-b-0 md:border-r border-white/10 pb-8 md:pb-0">
+                <div class="flex gap-1.5">
+                    <div
+                        class="stat-box w-11 h-14 flex items-center justify-center rounded-xl text-3xl font-black italic">
+                        3</div>
+                    <div
+                        class="stat-box w-11 h-14 flex items-center justify-center rounded-xl text-3xl font-black italic text-purple-500">
+                        1</div>
+                    <div
+                        class="stat-box w-11 h-14 flex items-center justify-center rounded-xl text-3xl font-black italic text-purple-500">
+                        9</div>
+                </div>
+                <p class="text-[11px] text-gray-500 uppercase font-black tracking-widest leading-tight">
+                    Сделанных<br>выкупов</p>
+            </div>
+            <div class="flex items-center gap-5">
+                <div class="flex gap-1.5">
+                    <div
+                        class="stat-box w-11 h-14 flex items-center justify-center rounded-xl text-3xl font-black italic text-emerald-400">
+                        3</div>
+                    <div
+                        class="stat-box w-11 h-14 flex items-center justify-center rounded-xl text-3xl font-black italic text-emerald-400">
+                        1</div>
+                    <div
+                        class="stat-box w-11 h-14 flex items-center justify-center rounded-xl text-3xl font-black italic">
+                        9</div>
+                </div>
+                <p class="text-[11px] text-gray-500 uppercase font-black tracking-widest leading-tight">Действий<br>с
+                    товарами</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 py-24 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+        <div class="relative order-2 lg:order-1">
+            <div class="relative border border-white/10 rounded-[3rem] p-10 bg-black/40 backdrop-blur-xl">
+                <img src="./img/img2.png" alt="Chart" class="w-full h-auto opacity-90">
+
+                <div
+                    class="absolute -top-10 left-1/2 -translate-x-1/2 bg-gray-900 border border-emerald-500 w-18 h-18 flex items-center justify-center rounded-full text-emerald-400 text-3xl shadow-[0_0_30px_rgba(16,185,129,0.3)]">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <div
+                    class="absolute top-1/4 -right-10 bg-emerald-500 w-14 h-14 flex items-center justify-center rounded-2xl shadow-2xl text-2xl text-white">
+                    <i class="fa-solid fa-calculator"></i>
+                </div>
+                <div
+                    class="absolute -bottom-10 left-1/4 bg-emerald-500 w-14 h-14 flex items-center justify-center rounded-2xl shadow-2xl text-2xl text-white">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <div
+                    class="absolute top-1/2 -left-10 bg-emerald-500 w-14 h-14 flex items-center justify-center rounded-2xl shadow-2xl text-2xl text-white">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="space-y-8 order-1 lg:order-2">
+            <h2 class="text-4xl md:text-5xl font-bold leading-tight">
+                Автоматизированная <br> система самовыкупов
+            </h2>
+            <p class="text-gray-400 text-lg leading-relaxed max-w-md">
+                Поставщики, производители, владельцы интернет-магазинов, которые планируют расширить каналы сбыта через
+                маркетплейсы.
+            </p>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 py-24 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="flex justify-center">
+            <img src="./img/img3.png" alt="Growth" class="w-full max-w-lg float-animation">
+        </div>
+        <div class="space-y-8">
+            <h2 class="text-4xl md:text-5xl font-bold leading-tight">Увеличение объема <br> продаж</h2>
+            <div class="space-y-6">
+                <p class="text-xl">
+                    <span
+                        class="text-indigo-500 font-bold uppercase text-sm tracking-widest block mb-1">Проблема:</span>
+                    <span class="text-gray-400 leading-relaxed">нет понимания, как масштабировать свой бизнес на
+                        Wildberries.</span>
+                </p>
+                <p class="text-xl">
+                    <span
+                        class="text-emerald-500 font-bold uppercase text-sm tracking-widest block mb-1">Решение:</span>
+                    <span class="text-gray-400 leading-relaxed">в TOGOTOP есть все инструменты для продвижения товарных
+                        карточек в ТОП категорий маркетплейса.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 py-24">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-24">
+            С <span class="text-emerald-500">TOGOTOP</span> все просто
+        </h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
+            <div class="space-y-14">
+                <div class="flex items-start gap-8">
+                    <div
+                        class="flex-shrink-0 w-14 h-14 rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center text-2xl font-black shadow-lg shadow-emerald-500/30">
+                        1</div>
+                    <div class="space-y-3">
+                        <h3 class="text-2xl font-bold italic">Зарегистрируйтесь</h3>
+                        <p class="text-gray-400 leading-relaxed">На вашем балансе уже есть <span
+                                class="text-white font-bold">150 рублей</span>, которые вы можете потратить на тест
+                            платформы.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-8">
+                    <div
+                        class="flex-shrink-0 w-14 h-14 rounded-full border-2 border-indigo-900 flex items-center justify-center text-2xl font-black text-indigo-400">
+                        2</div>
+                    <div class="space-y-3">
+                        <h3 class="text-2xl font-bold italic">Пополните баланс личного кабинета</h3>
+                        <p class="text-gray-400 leading-relaxed">Выберите один из тарифов пополнения или внесите
+                            произвольную сумму пополнения.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-8">
+                    <div
+                        class="flex-shrink-0 w-14 h-14 rounded-full border-2 border-indigo-900 flex items-center justify-center text-2xl font-black text-indigo-400">
+                        3</div>
+                    <div class="space-y-3">
+                        <h3 class="text-2xl font-bold italic">Запустите продвижение</h3>
+                        <p class="text-gray-400 leading-relaxed">Используйте все инструменты платформы для продвижения
+                            ваших товаров на маркетплейсе.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative">
+                <div class="bg-[#111] p-4 rounded-[2.5rem] border border-white/10 shadow-2xl overflow-hidden">
+                    <img src="./img/img4.png" alt="Dashboard"
+                        class="w-full rounded-2xl opacity-90 grayscale-[0.2] hover:grayscale-0 transition duration-500">
+                </div>
+                <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-indigo-600/20 blur-[80px] -z-10"></div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+  <section class="bg-[#121212] py-16 px-6">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="text-white text-3xl font-bold mb-10">
+      Наши <span class="text-[#00a878]">партнеры</span>
+    </h2>
+
+    <div class="flex flex-wrap items-center justify-between gap-8 opacity-90">
+      
+      <div class="flex items-center space-x-2 text-white">
+        <i class="fas fa-circle text-2xl"></i> <span class="text-xl font-semibold lowercase">anabar</span>
+      </div>
+
+      <div class="text-white text-2xl font-bold italic tracking-tighter">
+        in<span class="text-3xl">S</span>ales
+      </div>
+
+      <div class="flex items-center space-x-2 text-white font-bold">
+        <i class="fas fa-mountain text-xl"></i> 
+        <span>МойСклад</span>
+      </div>
+
+      <div class="flex items-center space-x-2 text-white leading-tight">
+        <div class="border-b-2 border-white pb-1">
+            <span class="block text-sm font-bold uppercase tracking-widest">Seller</span>
+            <span class="block text-[10px] uppercase tracking-[0.3em]">Expert</span>
+        </div>
+      </div>
+
+      <div class="flex items-center space-x-2 bg-white text-black px-3 py-1 rounded-full font-bold">
+        <span class="bg-black text-white rounded-full px-2 py-0.5 text-xs">A9</span>
+        <span class="text-sm lowercase">agency</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="max-w-7xl mx-auto px-6 py-20">
+        <h2 class="text-4xl font-black mb-12 uppercase">Для кого подойдет <span class="text-emerald-400">togotop</span>
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div
+                class="bg-[#141414] p-8 rounded-[2rem] border border-white/5 hover:border-indigo-500/50 transition-all group">
+                <div
+                    class="w-16 h-16 bg-emerald-500/10 rounded-full flex items-center justify-center text-emerald-400 text-3xl mb-6 group-hover:scale-110 transition">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Новичок</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">Поставщики, производители, владельцы
+                    интернет-магазинов, которые планируют расширить каналы.</p>
+            </div>
+
+            <div class="bg-[#141414] p-8 rounded-[2rem] border border-white/5">
+                <div
+                    class="w-16 h-16 bg-indigo-500/20 rounded-full flex items-center justify-center text-indigo-400 text-3xl mb-6">
+                    <i class="fa-solid fa-user-check"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Действующий селлер</h3>
+                <p class="text-gray-500 text-sm">Те, кто уже продает на WB и хочет автоматизировать процессы.</p>
+            </div>
+
+            <div class="bg-[#141414] p-8 rounded-[2rem] border border-white/5">
+                <div
+                    class="w-16 h-16 bg-indigo-500/20 rounded-full flex items-center justify-center text-indigo-400 text-3xl mb-6">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Менеджер маркетплейса</h3>
+                <p class="text-gray-500 text-sm">Профессионалы, управляющие кабинетами клиентов.</p>
+            </div>
+
+            <div class="bg-[#141414] p-8 rounded-[2rem] border border-white/5">
+                <div
+                    class="w-16 h-16 bg-indigo-500/20 rounded-full flex items-center justify-center text-indigo-400 text-3xl mb-6">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Digital студии</h3>
+                <p class="text-gray-500 text-sm">Компании, оказывающие услуги по продвижению брендов.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+<section class="max-w-7xl mx-auto px-6 py-24">
+    <div class="flex flex-col lg:flex-row gap-16">
+        
+        <div class="lg:w-1/3 lg:sticky lg:top-10 h-fit">
+            <p class="text-gray-500 uppercase tracking-[0.3em] text-[10px] font-bold mb-6">#отзывыклиентов</p>
+            <h2 class="text-4xl md:text-5xl font-black leading-tight mb-8 uppercase">
+                Пользователи платформы <span class="text-emerald-400">говорят o TOGOTOP</span>
+            </h2>
+            <p class="text-gray-400 text-sm mb-10 leading-relaxed">
+                97% клиентов довольны круглосуточной техподдержкой
+            </p>
+            <button class="bg-[#7C5CFF] hover:bg-[#6a4ae0] px-10 py-5 rounded-2xl font-bold text-white transition-all shadow-lg shadow-purple-500/20 active:scale-95">
+                Зарегистрироваться
+            </button>
+        </div>
+
+        <div class="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+            
+            <div class="space-y-6">
+                <div class="bg-[#141414] p-8 rounded-[2.5rem] border border-white/5 hover:border-indigo-500/30 transition-colors">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-[#7C5CFF] rounded-full flex items-center justify-center font-bold text-white">E</div>
+                        <div>
+                            <h4 class="font-bold text-sm text-white">Егор С.</h4>
+                            <p class="text-[10px] text-gray-500 uppercase">Бренд: MustHave</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-500 text-[10px] gap-1 mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span class="text-gray-500 ml-2">02.04.2022</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Система огонь! Уже шестой проект. Система огонь! Уже шестой проект на ней делаю. Система огонь!
+                    </p>
+                    <div class="flex gap-6 border-t border-white/5 pt-6">
+                        <button class="text-gray-500 text-xs flex items-center gap-2 hover:text-white transition"><i class="fa-regular fa-thumbs-up"></i> Нравится</button>
+                        <button class="text-gray-500 text-xs flex items-center gap-2 hover:text-white transition"><i class="fa-regular fa-thumbs-down"></i> 0</button>
+                    </div>
+                </div>
+
+                <div class="bg-[#141414] p-8 rounded-[2.5rem] border border-white/5">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-purple-500/20 rounded-full flex items-center justify-center font-bold text-purple-400 text-xl">E</div>
+                        <div>
+                            <h4 class="font-bold text-sm">Егор С.</h4>
+                            <p class="text-[10px] text-gray-500 uppercase italic">Бренд: MustHave</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-500 text-[10px] gap-1 mb-3 italic">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm italic">"Система огонь! Все работает как часы."</p>
+                </div>
+            </div>
+
+            <div class="space-y-6 md:mt-12">
+                <div class="bg-[#141414] p-8 rounded-[2.5rem] border border-white/5">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-indigo-600 rounded-full"></div>
+                        <div>
+                            <h4 class="font-bold text-sm">Егор С.</h4>
+                            <p class="text-[10px] text-gray-500 uppercase">Бренд: MustHave</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-500 text-[10px] gap-1 mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span class="text-gray-500 ml-2">07.04.2022</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Система огонь! Уже шестой проект. Система огонь!
+                    </p>
+                    <div class="flex gap-6 border-t border-white/5 pt-6">
+                        <button class="text-gray-500 text-xs flex items-center gap-2 hover:text-white transition"><i class="fa-regular fa-thumbs-up"></i> Нравится</button>
+                        <button class="text-gray-500 text-xs flex items-center gap-2 hover:text-white transition"><i class="fa-regular fa-thumbs-down"></i> 3</button>
+                    </div>
+                </div>
+
+                <div class="bg-[#141414] p-8 rounded-[2.5rem] border border-white/5">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-emerald-500/20 rounded-full"></div>
+                        <div>
+                            <h4 class="font-bold text-sm">Егор С.</h4>
+                            <p class="text-[10px] text-gray-500 uppercase">Бренд: MustHave</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm">Лучшая поддержка 24/7. Помогли быстро настроить кабинет.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-20">
+    <div class="bg-[#111] rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden border border-white/5">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0); background-size: 40px 40px;"></div>
+        </div>
+
+        <div class="relative z-10 space-y-8">
+            <h2 class="text-4xl md:text-6xl font-black uppercase italic">
+                Попробуйте <span class="text-emerald-400">бесплатно</span>
+            </h2>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
+                Используйте систему продвижения на маркетплейсах по максимуму
+            </p>
+            <div class="pt-4">
+                <button class="bg-[#2EB37A] hover:bg-[#269a68] px-12 py-5 rounded-2xl text-white font-bold text-lg transition-all transform hover:scale-105 active:scale-95 shadow-xl shadow-emerald-500/20">
+                    Начать продвижение
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-20">
+    <div class="relative p-[1px] rounded-[40px] bg-gradient-to-b from-cyan-500/50 to-transparent">
+        <div class="bg-[#0b0b0b] rounded-[40px] p-8 md:p-16">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 border-b border-white/5 pb-12">
+                <div class="lg:col-span-3">
+                    <div class="flex items-center gap-2 font-black text-3xl tracking-tighter mb-10">
+                        <span class="text-indigo-500">///</span> TOGOTOP
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-9 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div>
+                        <p class="text-gray-500 text-xs uppercase tracking-widest mb-2">Телефон:</p>
+                        <a href="tel:+79391110534" class="text-lg font-bold hover:text-cyan-400 transition">+7 (939) 111-05-34</a>
+                    </div>
+                    <div>
+                        <p class="text-gray-500 text-xs uppercase tracking-widest mb-2">Почта для вопросов:</p>
+                        <a href="mailto:info@togotop.ru" class="text-lg font-bold hover:text-cyan-400 transition border-b border-white/20">info@togotop.ru</a>
+                    </div>
+                    <div>
+                        <p class="text-gray-500 text-xs uppercase tracking-widest mb-2">Партнёрский отдел:</p>
+                        <a href="mailto:partners@togotop.ru" class="text-lg font-bold hover:text-cyan-400 transition border-b border-white/20">partners@togotop.ru</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between py-10 border-b border-white/5 gap-6">
+                <div class="flex gap-2">
+                    <span class="text-gray-500">Адрес:</span>
+                    <span class="font-medium">г. Москва, Нижегородская ул., 29-33с5 (БЦ Нижегородский).</span>
+                </div>
+                <div class="flex gap-2">
+                    <span class="text-gray-500">Работа офиса:</span>
+                    <span class="font-medium uppercase text-sm">с 09:00 до 19:00 по московскому времени.</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-10 py-12">
+                <div class="space-y-4">
+                    <h5 class="font-bold border-b border-white/10 pb-2 mb-4 italic">Сервисы</h5>
+                    <ul class="text-gray-500 text-sm space-y-3">
+                        <li><a href="#" class="hover:text-white transition">Выкупы</a></li>
+                        <li><a href="#" class="hover:text-white transition">Лайки</a></li>
+                        <li><a href="#" class="hover:text-white transition">Отзывы</a></li>
+                        <li><a href="#" class="hover:text-white transition">Аналитика</a></li>
+                    </ul>
+                    <a href="#" class="block font-bold pt-4 hover:text-cyan-400 transition border-b border-cyan-500/30 w-fit">Как это работает</a>
+                </div>
+
+                <div class="space-y-4">
+                    <h5 class="font-bold border-b border-white/10 pb-2 mb-4 italic">Партнерам</h5>
+                    <ul class="text-gray-500 text-sm space-y-3">
+                        <li><a href="#" class="hover:text-white transition">Реферальная программа</a></li>
+                        <li><a href="#" class="hover:text-white transition">Для агентств</a></li>
+                        <li><a href="#" class="hover:text-white transition">Наши партнеры</a></li>
+                    </ul>
+                    <a href="#" class="block font-bold pt-4 hover:text-cyan-400 transition border-b border-cyan-500/30 w-fit">Тарифы</a>
+                </div>
+
+                <div class="space-y-4">
+                    <h5 class="font-bold border-b border-white/10 pb-2 mb-4 italic">Сервисы</h5>
+                    <ul class="text-gray-500 text-sm space-y-3">
+                        <li><a href="#" class="hover:text-white transition">Документация</a></li>
+                        <li><a href="#" class="hover:text-white transition">Обучение</a></li>
+                        <li><a href="#" class="hover:text-white transition">Часто задаваемые вопросы</a></li>
+                    </ul>
+                    <a href="#" class="block font-bold pt-4 hover:text-cyan-400 transition border-b border-cyan-500/30 w-fit">Переезд на TOGOTOP</a>
+                </div>
+
+                <div class="space-y-4">
+                    <h5 class="font-bold border-b border-white/10 pb-2 mb-4 italic">Платформа</h5>
+                    <ul class="text-gray-500 text-sm space-y-3">
+                        <li><a href="#" class="hover:text-white transition">Техподдержка</a></li>
+                        <li><a href="#" class="hover:text-white transition">Обновления платформы</a></li>
+                        <li><a href="#" class="hover:text-white transition">Блог для селлеров</a></li>
+                    </ul>
+                    <a href="#" class="block font-bold pt-4 hover:text-cyan-400 transition border-b border-cyan-500/30 w-fit">Ваши идеи</a>
+                </div>
+
+                <div class="space-y-4">
+                    <h5 class="font-bold border-b border-white/10 pb-2 mb-4 italic">О Нас</h5>
+                    <ul class="text-gray-500 text-sm space-y-3">
+                        <li><a href="#" class="hover:text-white transition">Контакты</a></li>
+                        <li><a href="#" class="hover:text-white transition">О Компании</a></li>
+                        <li><a href="#" class="hover:text-white transition">Вакансии</a></li>
+                    </ul>
+                    <div class="flex gap-2 pt-6">
+                        <a href="#" class="w-10 h-10 bg-[#4c6ef5] rounded-full flex items-center justify-center text-white text-lg hover:scale-110 transition"><i class="fa-brands fa-vk"></i></a>
+                        <a href="#" class="w-10 h-10 bg-[#ff0000] rounded-full flex items-center justify-center text-white text-lg hover:scale-110 transition"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="w-10 h-10 bg-[#229ed9] rounded-full flex items-center justify-center text-white text-lg hover:scale-110 transition"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-gradient-to-tr from-purple-500 to-pink-500 rounded-full flex items-center justify-center text-white text-lg hover:scale-110 transition"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between items-center mt-10 text-[12px] text-gray-500 gap-4">
+        <p>© «ТОГО» — все права защищены, 2022</p>
+        <a href="#" class="hover:text-white transition">Политика конфиденциальности</a>
+    </div>
+</section>
+    
+
+</body>
+
+</html>
